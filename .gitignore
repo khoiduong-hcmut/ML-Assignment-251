@@ -1,0 +1,33 @@
+# --- Python & System ---
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- IDE / Editors ---
+.vscode/
+.idea/
+*.swp
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Project Data (Download & Raw) ---
+data/*
+!data/.gitkeep
+
+# --- Generated Features (Intermediate Data) ---
+features/*
+!features/.gitkeep
+
+# --- Reports & Outputs ---
+reports/*
+!reports/.gitkeep
